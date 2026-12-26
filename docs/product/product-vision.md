@@ -2,11 +2,13 @@
 
 ## Vision
 
-OrderMe gives customers a way to order from a merchant's digital menu using a QR code, follow preparation, and collect the completed order using a pickup QR code. It gives merchants a workflow for managing menus, handling orders, and recording handoff. Platform administrators need visibility and management capabilities across the multi-merchant ecosystem.
+OrderMe gives customers a way to order from a merchant's digital menu using a QR code, follow preparation, and collect the completed order using a pickup QR code. Customers sign in with one account across merchants to browse menus, order, and track pickup. Merchants can turn existing menu files or photos into a draft catalog, manage menus, process orders, and verify handoff. Platform administrators need visibility and management capabilities across the multi-merchant ecosystem.
 
 ## Problem to solve
 
-Ordering and pickup involve two handoffs. The customer needs to communicate what to prepare, including customizations. The merchant needs to match the completed order to the person collecting it. OrderMe brings menu selection, preparation status, and pickup verification into one order journey.
+Ordering and pickup involve two handoffs. The customer needs to communicate what to prepare, including customizations. The merchant needs to verify that the pickup code matches the prepared order before handing it over. OrderMe brings menu selection, preparation status, and pickup verification into one order journey.
+
+Merchants may already have menus in photos, documents, or spreadsheets. Guided import lets them start with those files and use the same catalog tools for later changes.
 
 The initial product is designed for multiple business categories. Which categories and merchant operating models should be supported at launch remains open ([BD-01](business-requirements.md#open-business-decisions)).
 
@@ -14,9 +16,9 @@ The initial product is designed for multiple business categories. Which categori
 
 | User | Intended outcome |
 | --- | --- |
-| Customer | Find the intended merchant's menu, submit the intended order, know when it can be collected, and present a pickup QR code at handoff. |
-| Merchant | Manage branches and menus, receive clear order details, communicate progress, and verify pickup before completing an order. |
-| Platform administrator | Monitor the ecosystem and carry out authorized management actions within an agreed operating policy. |
+| Customer | Find the right menu on OrderMe Web or OrderMe App, submit an order, know when it is ready, and present a pickup QR code. |
+| Merchant | Use OrderMe Merchant Portal Web or App to manage branches, review imported menus, communicate order progress, and verify pickup. |
+| Platform administrator | Use OrderMe Admin Portal Web to monitor the platform and carry out authorized actions across merchants. |
 
 ## Candidate success measures
 
